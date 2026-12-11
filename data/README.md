@@ -19,4 +19,4 @@ The pipeline refuses to run if the array hashes do not match `code/config.json`.
 
 The source files, canonical feature mapping and cleaning steps (including the HIL sentinel value −123,456) are described in Section 3 of the paper.
 
-**Access to the processed arrays:** available from the author on request (jiangshenoffer1@outlook.com).
+**Access to the processed arrays:** available from the author on request (jiangshen2002@gmail.com).
