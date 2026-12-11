@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.npy
+04_data_processed_frozen/
+08_results_revision/
+.DS_Store
+
+
