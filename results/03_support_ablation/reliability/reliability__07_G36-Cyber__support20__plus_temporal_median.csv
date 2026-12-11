@@ -1,0 +1,11 @@
+bin,lower,upper,n,mean_predicted_fault_probability,observed_fault_fraction,domain,support_fraction,stage
+0,0.0,0.1,0,,,07_G36-Cyber,0.2,plus_temporal_median
+1,0.1,0.2,0,,,07_G36-Cyber,0.2,plus_temporal_median
+2,0.2,0.30000000000000004,0,,,07_G36-Cyber,0.2,plus_temporal_median
+3,0.30000000000000004,0.4,20,0.32798049197448037,0.5,07_G36-Cyber,0.2,plus_temporal_median
+4,0.4,0.5,0,,,07_G36-Cyber,0.2,plus_temporal_median
+5,0.5,0.6000000000000001,0,,,07_G36-Cyber,0.2,plus_temporal_median
+6,0.6000000000000001,0.7000000000000001,15,0.6613082011221691,0.8666666666666667,07_G36-Cyber,0.2,plus_temporal_median
+7,0.7000000000000001,0.8,14,0.7503100747995418,0.9285714285714286,07_G36-Cyber,0.2,plus_temporal_median
+8,0.8,0.9,49,0.8568373833792772,0.42857142857142855,07_G36-Cyber,0.2,plus_temporal_median
+9,0.9,1.0,198,0.9733684519218249,0.8333333333333334,07_G36-Cyber,0.2,plus_temporal_median

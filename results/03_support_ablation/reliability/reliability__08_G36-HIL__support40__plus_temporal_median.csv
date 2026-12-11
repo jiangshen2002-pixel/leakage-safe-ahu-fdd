@@ -1,0 +1,11 @@
+bin,lower,upper,n,mean_predicted_fault_probability,observed_fault_fraction,domain,support_fraction,stage
+0,0.0,0.1,0,,,08_G36-HIL,0.4,plus_temporal_median
+1,0.1,0.2,0,,,08_G36-HIL,0.4,plus_temporal_median
+2,0.2,0.30000000000000004,0,,,08_G36-HIL,0.4,plus_temporal_median
+3,0.30000000000000004,0.4,0,,,08_G36-HIL,0.4,plus_temporal_median
+4,0.4,0.5,91,0.45251241157716043,0.8131868131868132,08_G36-HIL,0.4,plus_temporal_median
+5,0.5,0.6000000000000001,43,0.5093028297719815,0.7674418604651163,08_G36-HIL,0.4,plus_temporal_median
+6,0.6000000000000001,0.7000000000000001,0,,,08_G36-HIL,0.4,plus_temporal_median
+7,0.7000000000000001,0.8,0,,,08_G36-HIL,0.4,plus_temporal_median
+8,0.8,0.9,0,,,08_G36-HIL,0.4,plus_temporal_median
+9,0.9,1.0,0,,,08_G36-HIL,0.4,plus_temporal_median

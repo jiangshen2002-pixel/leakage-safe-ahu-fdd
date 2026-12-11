@@ -1,0 +1,11 @@
+bin,lower,upper,n,mean_predicted_fault_probability,observed_fault_fraction,domain,support_fraction,stage
+0,0.0,0.1,0,,,08_G36-HIL,0.4,target_repr_adapter
+1,0.1,0.2,0,,,08_G36-HIL,0.4,target_repr_adapter
+2,0.2,0.30000000000000004,0,,,08_G36-HIL,0.4,target_repr_adapter
+3,0.30000000000000004,0.4,0,,,08_G36-HIL,0.4,target_repr_adapter
+4,0.4,0.5,82,0.4493339972599818,0.8048780487804879,08_G36-HIL,0.4,target_repr_adapter
+5,0.5,0.6000000000000001,52,0.514257776564071,0.7884615384615384,08_G36-HIL,0.4,target_repr_adapter
+6,0.6000000000000001,0.7000000000000001,0,,,08_G36-HIL,0.4,target_repr_adapter
+7,0.7000000000000001,0.8,0,,,08_G36-HIL,0.4,target_repr_adapter
+8,0.8,0.9,0,,,08_G36-HIL,0.4,target_repr_adapter
+9,0.9,1.0,0,,,08_G36-HIL,0.4,target_repr_adapter

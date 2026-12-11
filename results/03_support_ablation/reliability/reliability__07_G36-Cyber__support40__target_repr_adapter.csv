@@ -1,0 +1,11 @@
+bin,lower,upper,n,mean_predicted_fault_probability,observed_fault_fraction,domain,support_fraction,stage
+0,0.0,0.1,0,,,07_G36-Cyber,0.4,target_repr_adapter
+1,0.1,0.2,0,,,07_G36-Cyber,0.4,target_repr_adapter
+2,0.2,0.30000000000000004,15,0.2879420834575316,0.6,07_G36-Cyber,0.4,target_repr_adapter
+3,0.30000000000000004,0.4,25,0.34307086453999497,0.32,07_G36-Cyber,0.4,target_repr_adapter
+4,0.4,0.5,10,0.4410007270784093,0.7,07_G36-Cyber,0.4,target_repr_adapter
+5,0.5,0.6000000000000001,39,0.5681089667312704,0.6153846153846154,07_G36-Cyber,0.4,target_repr_adapter
+6,0.6000000000000001,0.7000000000000001,68,0.6450837014983395,0.8088235294117647,07_G36-Cyber,0.4,target_repr_adapter
+7,0.7000000000000001,0.8,11,0.725824619058008,1.0,07_G36-Cyber,0.4,target_repr_adapter
+8,0.8,0.9,43,0.8482160418868141,1.0,07_G36-Cyber,0.4,target_repr_adapter
+9,0.9,1.0,5,0.9146257161201072,1.0,07_G36-Cyber,0.4,target_repr_adapter
