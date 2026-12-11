@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "Leakage-safe cross-domain AHU fault detection: code and frozen results"
+authors:
+  - family-names: Jiang
+    given-names: Shen
+    affiliation: "University of Malaya"
+license: MIT
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Jiang
+      given-names: Shen
+  title: "Leakage-safe cross-domain AHU fault detection for building operation: adaptation reliability under limited target information"
+  journal: "Energy and Buildings"
+  volume: 372
+  start: 118275
+  year: 2026
+  doi: "10.1016/j.enbuild.2026.118275"

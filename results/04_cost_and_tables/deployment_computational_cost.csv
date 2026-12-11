@@ -1,0 +1,3 @@
+domain,support_fraction,support_n,query_n,n_seed_models,mean_model_size_mb,mean_support_plus_query_encoder_inference_sec_per_seed,mean_target_adapter_fit_plus_query_sec_per_seed,ensemble_temporal_smoothing_sec,approx_query_latency_ms_per_window_per_seed,hardware
+07_G36-Cyber,0.2,72,296,5,0.4219614028930664,0.00150419594720006,0.004372966475784779,0.004917564801871777,0.004087488986956685,NVIDIA GeForce RTX 4090
+08_G36-HIL,0.2,45,183,5,0.4219614028930664,0.0010160780511796474,0.0014785498380661011,0.0027251942083239555,0.004456482680612489,NVIDIA GeForce RTX 4090

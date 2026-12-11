@@ -1,0 +1,161 @@
+{
+  "status": "PASS",
+  "X_shape": [
+    58484,
+    12,
+    110
+  ],
+  "X_dtype": "float32",
+  "y_shape": [
+    58484
+  ],
+  "y_dtype": "int64",
+  "split_counts": {
+    "train": 34465,
+    "gap": 9704,
+    "test": 6997,
+    "val": 6709,
+    "external_test": 609
+  },
+  "cross_split_group_count": 0,
+  "internal_train_n": 34465,
+  "internal_val_n": 6709,
+  "internal_test_n": 6997,
+  "external_counts": {
+    "07_G36-Cyber": 376,
+    "08_G36-HIL": 233
+  },
+  "scaler_fit_rule": "internal domains AND strict_split=train only",
+  "support_selection_rule": "within each already-held-out external file/run, deterministic earliest windows are support; at least one intervening window is embargoed and enlarged if required for raw-row disjointness; no target labels are used for partitioning",
+  "primary_support_fraction": 0.2,
+  "support_fractions": [
+    0.05,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5
+  ],
+  "review_budgets": [
+    0.0,
+    0.1,
+    0.2,
+    0.3
+  ],
+  "seeds": [
+    42,
+    1234,
+    2024,
+    2025,
+    3407
+  ]
+}
+PRE-FLIGHT PASS
+      domain  support_fraction_requested  support_fraction_actual  support_n  gap_n  query_n  support_normal_n  support_fault_n  query_normal_n  query_fault_n  support_file_n  gap_file_n  query_file_n  external_file_n  shared_frozen_group_n_expected  raw_overlap_file_n  chronology_violation_file_n  missing_embargo_file_n  support_episode_without_query_n historical_count_reference_match status reason
+07_G36-Cyber                        0.05                 0.042553         16      8      352                 4               12              88            264               8           8             8                8                               8                   0                            0                       0                                0                              NaN   PASS     ok
+07_G36-Cyber                        0.10                 0.106383         40      8      328                10               30              82            246               8           8             8                8                               8                   0                            0                       0                                0                             True   PASS     ok
+07_G36-Cyber                        0.20                 0.191489         72      8      296                18               54              74            222               8           8             8                8                               8                   0                            0                       0                                0                             True   PASS     ok
+07_G36-Cyber                        0.30                 0.297872        112      8      256                28               84              64            192               8           8             8                8                               8                   0                            0                       0                                0                             True   PASS     ok
+07_G36-Cyber                        0.40                 0.404255        152      8      216                38              114              54            162               8           8             8                8                               8                   0                            0                       0                                0                             True   PASS     ok
+07_G36-Cyber                        0.50                 0.510638        192      8      176                48              144              44            132               8           8             8                8                               8                   0                            0                       0                                0                             True   PASS     ok
+  08_G36-HIL                        0.05                 0.042918         10      5      218                 2                8              44            174               5           5             5                5                               5                   0                            0                       0                                0                              NaN   PASS     ok
+  08_G36-HIL                        0.10                 0.103004         24      5      204                 5               19              41            163               5           5             5                5                               5                   0                            0                       0                                0                             True   PASS     ok
+  08_G36-HIL                        0.20                 0.193133         45      5      183                 9               36              37            146               5           5             5                5                               5                   0                            0                       0                                0                             True   PASS     ok
+  08_G36-HIL                        0.30                 0.300429         70      5      158                14               56              32            126               5           5             5                5                               5                   0                            0                       0                                0                             True   PASS     ok
+  08_G36-HIL                        0.40                 0.403433         94      5      134                19               75              27            107               5           5             5                5                               5                   0                            0                       0                                0                             True   PASS     ok
+  08_G36-HIL                        0.50                 0.506438        118      5      110                24               94              22             88               5           5             5                5                               5                   0                            0                       0                                0                             True   PASS     ok
+EXTERNAL PARTITION AUDIT PASS
+      domain   n  fault_prevalence  source_test_fault_prevalence  label_shift_abs  domain_classifier_auc_mean  domain_classifier_auc_sd  domain_classifier_valid_folds  domain_classifier_n_splits_requested domain_classifier_status  source_group_n  target_group_n  nonfinite_rate  extreme_abs_z_gt6_rate  near_flat_window_feature_rate
+07_G36-Cyber 376          0.750000                       0.65328         0.096720                    0.968457                  0.035551                              5                                     5                       ok             721               8             0.0                0.001068                       0.689724
+  08_G36-HIL 233          0.798283                       0.65328         0.145003                    0.999997                  0.000007                              5                                     5                       ok             721               5             0.0                0.002998                       0.650020
+DOMAIN SHIFT AUDIT PASS
+      domain                                              feature engineering_group  target_extreme_abs_z_gt6_rate  abs_smd  wasserstein  target_near_flat_window_rate
+07_G36-Cyber    Measured AHU Supply Air Duct Static Pressure (Pa)          pressure                       0.070035 0.385615     1.079489                      0.292553
+07_G36-Cyber Flow Rate of the Hot Water Loop in the Bypass (kg/s)              flow                       0.047429 0.405288     0.757711                      0.928191
+07_G36-Cyber                        AHU Mixed Air Temperature (K)       temperature                       0.000000 0.901151     0.603765                      0.143617
+07_G36-Cyber             AHU Outdoor Air Dry Bulb Temperature (K)       temperature                       0.000000 0.815228     0.566514                      0.058511
+07_G36-Cyber             AHU Outdoor Air Wet Bulb Temperature (K)       temperature                       0.000000 0.761323     0.518286                      0.021277
+07_G36-Cyber                       AHU Return Air Temperature (K)       temperature                       0.000000 0.440559     0.290727                      0.164894
+07_G36-Cyber    AHU Supply Air Duct Static Pressure Setpoint (Pa)          pressure                       0.000000 0.202823     0.188561                      0.558511
+07_G36-Cyber            AHU Supply Air Fan Status (0: off, 1: on)               fan                       0.000000 0.013301     0.032824                      0.933511
+07_G36-Cyber                       AHU Supply Air Temperature (K)       temperature                       0.000000 0.311570     0.564498                      0.143617
+07_G36-Cyber              AHU Supply Air Temperature Setpoint (K)       temperature                       0.000000 0.466608     0.477215                      0.901596
+  08_G36-HIL    AHU Supply Air Duct Static Pressure Setpoint (Pa)          pressure                       0.314020 1.004303    10.737929                      0.467811
+  08_G36-HIL      Power Consumption of the Cooling Water Pump (W)      power_energy                       0.012160 0.454839     0.581756                      0.000000
+  08_G36-HIL                 Power Consumption of the Chiller (W)      power_energy                       0.003577 0.594756     0.739097                      0.000000
+  08_G36-HIL                        AHU Mixed Air Temperature (K)       temperature                       0.000000 1.702710     0.864364                      0.000000
+  08_G36-HIL             AHU Outdoor Air Dry Bulb Temperature (K)       temperature                       0.000000 1.381527     0.765046                      0.051502
+  08_G36-HIL             AHU Outdoor Air Wet Bulb Temperature (K)       temperature                       0.000000 1.342441     0.730138                      0.021459
+  08_G36-HIL                       AHU Return Air Temperature (K)       temperature                       0.000000 0.854854     0.459972                      0.137339
+  08_G36-HIL            AHU Supply Air Fan Status (0: off, 1: on)               fan                       0.000000 0.043519     0.084360                      0.806867
+  08_G36-HIL                       AHU Supply Air Temperature (K)       temperature                       0.000000 1.366833     1.476020                      0.141631
+  08_G36-HIL              AHU Supply Air Temperature Setpoint (K)       temperature                       0.000000 0.189585     0.612972                      0.592275
+DOMAIN SHIFT FEATURE DECOMPOSITION PASS
+                                 mean       std  count
+method        domain                                  
+ccalign       07_G36-Cyber   0.342367  0.042655      5
+              08_G36-HIL     0.466077  0.038441      5
+cnn1d         07_G36-Cyber   0.435950  0.043476      5
+              08_G36-HIL     0.466821  0.032829      5
+              internal_test  0.789897  0.014053      5
+coral         07_G36-Cyber   0.375473  0.030263      5
+              08_G36-HIL     0.515419  0.035317      5
+corrgcn_coral 07_G36-Cyber   0.415153  0.024204      5
+              08_G36-HIL     0.461855  0.032762      5
+dann          07_G36-Cyber   0.366802  0.053808      5
+              08_G36-HIL     0.444601  0.137437      5
+gru           07_G36-Cyber   0.314880  0.049293      5
+              08_G36-HIL     0.498281  0.023631      5
+              internal_test  0.806489  0.032331      5
+lr            07_G36-Cyber   0.402850       NaN      1
+              08_G36-HIL     0.225094       NaN      1
+              internal_test  0.810629       NaN      1
+mlp           07_G36-Cyber   0.357360  0.026511      5
+              08_G36-HIL     0.489962  0.031716      5
+              internal_test  0.795408  0.014168      5
+mmd           07_G36-Cyber   0.364535  0.070443      5
+              08_G36-HIL     0.486513  0.045827      5
+CORE MODEL RUN COMPLETE
+      domain  support_fraction                stage  macro_f1  normal_f1  fault_f1      ece    brier
+07_G36-Cyber              0.05 source_seed_ensemble  0.253158   0.355000  0.151316 0.620321 0.592521
+07_G36-Cyber              0.05  target_repr_adapter  0.563743   0.278689  0.848797 0.073195 0.181121
+07_G36-Cyber              0.05 plus_temporal_median  0.563743   0.278689  0.848797 0.072085 0.180970
+07_G36-Cyber              0.10 source_seed_ensemble  0.256066   0.362667  0.149466 0.624275 0.596557
+07_G36-Cyber              0.10  target_repr_adapter  0.552181   0.254545  0.849817 0.138858 0.197121
+07_G36-Cyber              0.10 plus_temporal_median  0.552181   0.254545  0.849817 0.138478 0.196936
+07_G36-Cyber              0.20 source_seed_ensemble  0.254862   0.373178  0.136546 0.632395 0.603159
+07_G36-Cyber              0.20  target_repr_adapter  0.537644   0.226804  0.848485 0.173562 0.207870
+07_G36-Cyber              0.20 plus_temporal_median  0.532086   0.212766  0.851406 0.174215 0.207008
+07_G36-Cyber              0.30 source_seed_ensemble  0.258320   0.377104  0.139535 0.629766 0.595898
+07_G36-Cyber              0.30  target_repr_adapter  0.522981   0.217391  0.828571 0.061352 0.176659
+07_G36-Cyber              0.30 plus_temporal_median  0.522981   0.217391  0.828571 0.056978 0.176229
+07_G36-Cyber              0.40 source_seed_ensemble  0.267316   0.372470  0.162162 0.616821 0.581119
+07_G36-Cyber              0.40  target_repr_adapter  0.670732   0.500000  0.841463 0.097573 0.167938
+07_G36-Cyber              0.40 plus_temporal_median  0.662171   0.485437  0.838906 0.107667 0.167183
+07_G36-Cyber              0.50 source_seed_ensemble  0.272727   0.363636  0.181818 0.612273 0.579655
+07_G36-Cyber              0.50  target_repr_adapter  0.716370   0.577778  0.854962 0.111243 0.151353
+07_G36-Cyber              0.50 plus_temporal_median  0.721793   0.584270  0.859316 0.112363 0.150781
+  08_G36-HIL              0.05 source_seed_ensemble  0.474458   0.322581  0.626335 0.406471 0.415907
+  08_G36-HIL              0.05  target_repr_adapter  0.462894   0.108108  0.817680 0.196722 0.249752
+  08_G36-HIL              0.05 plus_temporal_median  0.482228   0.121212  0.843243 0.233441 0.249746
+  08_G36-HIL              0.10 source_seed_ensemble  0.465255   0.328947  0.601562 0.419662 0.429745
+  08_G36-HIL              0.10  target_repr_adapter  0.479982   0.105263  0.854701 0.248009 0.248774
+  08_G36-HIL              0.10 plus_temporal_median  0.479982   0.105263  0.854701 0.248071 0.248806
+  08_G36-HIL              0.20 source_seed_ensemble  0.444148   0.337838  0.550459 0.445966 0.457203
+  08_G36-HIL              0.20  target_repr_adapter  0.249385   0.347826  0.150943 0.244226 0.254213
+  08_G36-HIL              0.20 plus_temporal_median  0.247097   0.354067  0.140127 0.244275 0.254278
+  08_G36-HIL              0.30 source_seed_ensemble  0.421104   0.347826  0.494382 0.479572 0.478395
+  08_G36-HIL              0.30  target_repr_adapter  0.506250   0.200000  0.812500 0.122562 0.220812
+  08_G36-HIL              0.30 plus_temporal_median  0.514301   0.206897  0.821705 0.138055 0.222323
+  08_G36-HIL              0.40 source_seed_ensemble  0.451041   0.348624  0.553459 0.426002 0.426123
+  08_G36-HIL              0.40  target_repr_adapter  0.404651   0.293578  0.515723 0.111164 0.268826
+  08_G36-HIL              0.40 plus_temporal_median  0.364068   0.288136  0.440000 0.162100 0.271985
+  08_G36-HIL              0.50 source_seed_ensemble  0.460784   0.333333  0.588235 0.422230 0.418115
+  08_G36-HIL              0.50  target_repr_adapter  0.574194   0.400000  0.748387 0.085659 0.238518
+  08_G36-HIL              0.50 plus_temporal_median  0.546022   0.376812  0.715232 0.059954 0.237499
+SUPPORT / ABLATION RUN COMPLETE
+      domain  support_fraction  support_n  query_n  n_seed_models  mean_model_size_mb  mean_support_plus_query_encoder_inference_sec_per_seed  mean_target_adapter_fit_plus_query_sec_per_seed  ensemble_temporal_smoothing_sec  approx_query_latency_ms_per_window_per_seed                hardware
+07_G36-Cyber               0.2         72      296              5            0.421961                                                0.001504                                         0.004373                         0.004918                                     0.004087 NVIDIA GeForce RTX 4090
+  08_G36-HIL               0.2         45      183              5            0.421961                                                0.001016                                         0.001479                         0.002725                                     0.004456 NVIDIA GeForce RTX 4090
+COST/TABLE STAGE COMPLETE
+ENB110D V1.3 FULL COMPLETE

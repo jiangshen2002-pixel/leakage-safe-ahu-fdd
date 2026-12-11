@@ -1,0 +1,111 @@
+feature_index,feature,train_scalar_n,train_sentinel_n,train_sentinel_rate,train_nonfinite_n,train_valid_n,train_imputation_median
+0,AHU Mixed Air Temperature (K),413580,0,0.0,0,413580,287.57000732421875
+1,AHU Outdoor Air Dry Bulb Temperature (K),413580,0,0.0,0,413580,284.57623291015625
+2,AHU Outdoor Air Wet Bulb Temperature (K),413580,0,0.0,0,413580,283.65045166015625
+3,AHU Return Air Temperature (K),413580,0,0.0,0,413580,293.3365478515625
+4,AHU Supply Air Duct Static Pressure Setpoint (Pa),413580,0,0.0,0,413580,60.0
+5,"AHU Supply Air Fan Status (0: off, 1: on)",413580,0,0.0,0,413580,0.0
+6,AHU Supply Air Temperature (K),413580,0,0.0,0,413580,290.7896423339844
+7,AHU Supply Air Temperature Setpoint (K),413580,0,0.0,0,413580,294.1499938964844
+8,"Boiler Control Signal (0: off, 1: on)",413580,0,0.0,0,413580,0.0
+9,"Boiler Plant Equipment Operation Signal (0: off, 1: on)",413580,0,0.0,0,413580,0.0
+10,Chilled Water Flow Rate of the Chilled Water Loop into the Cooling Coil (kg/s),413580,0,0.0,0,413580,0.0
+11,Chilled Water Flow Rate of the Chiller (kg/s),413580,0,0.0,0,413580,0.0
+12,Chilled Water Flow Rate of the WSE (kg/s),413580,0,0.0,0,413580,0.0
+13,"Chiller Bypass Valve Control Signal (0: free cooling mode is deactivated, 1: free cooling is activated)",413580,0,0.0,0,413580,0.0
+14,"Chiller On/Off Signal (0: off, 1: on)",413580,0,0.0,0,413580,0.0
+15,"Chiller Plant Equipment Operation Signal (0: off, 1: on)",413580,0,0.0,0,413580,0.0
+16,"Condenser Water Loop Shutoff Valve Control Signal (fraction, 0: valve should be fully closed to 1: valve should be fully open)",413580,0,0.0,0,413580,0.0
+17,"Control Signal for AHU Cooling Coil Valve from BAS (fraction, 0: valve should be fully closed to 1: valve should be fully open)",413580,0,0.0,0,413580,0.0
+18,"Control Signal for AHU Exhaust Air Damper (fraction, 0: damper should be fully closed to 1: damper should be fully open)",413580,0,0.0,0,413580,1.0
+19,"Control Signal for AHU Heating Coil Valve (fraction, 0: valve should be fully closed to 1: valve should be fully open)",413580,0,0.0,0,413580,0.0
+20,"Control Signal for AHU Outdoor Air Damper from BAS (fraction, 0: damper should be fully closed to 1: damper should be fully open)",413580,0,0.0,0,413580,0.0
+21,"Control Signal for AHU Return Air Damper (fraction, 0: damper should be fully closed to 1: damper should be fully open)",413580,0,0.0,0,413580,1.0
+22,Cooling Coil Discharge Air Temperature (K),413580,0,0.0,0,413580,290.2449035644531
+23,Cooling Coil Heat Transfer Rate (W),413580,0,0.0,0,413580,0.0
+24,"Cooling Mode Control Signal (1: free cooling , 2: partial mechanical, 3: full mechanical, 4: off)",413580,0,0.0,0,413580,4.0
+25,"Cooling Tower Fan Speed Control Signal (fraction, 0: fan speed should be 0% to 1:fan speed should be 100%)",413580,0,0.0,0,413580,0.0
+26,Cooling Water Flow Rate of the Chiller (kg/s),413580,0,0.0,0,413580,0.0
+27,Cooling Water Flow Rate of the WSE (kg/s),413580,0,0.0,0,413580,0.0
+28,Core Zone Reheating Coil Valve Power Consumption (W),413580,0,0.0,0,413580,0.0
+29,Core Zone Reheating Coil Valve Power Control Signal (W),413580,0,0.0,0,413580,0.0
+30,Core Zone Room Cooling Setpoint (K),413580,0,0.0,0,413580,303.1499938964844
+31,Core Zone Room Heating Setpoint (K),413580,0,0.0,0,413580,285.1499938964844
+32,Core Zone Room Temperature (K),413580,0,0.0,0,413580,297.1063537597656
+33,"Core Zone VAV Damper Control Signal (fraction, 0: damper should be fully closed to 1: damper should be fully open)",413580,0,0.0,0,413580,0.05000000074505806
+34,"Core Zone VAV Damper Position (fraction, 0: fully closed to 1: fully open)",413580,0,0.0,0,413580,0.41200366616249084
+35,Core Zone VAV Discharge Air Flow Rate (m3/s),413580,0,0.0,0,413580,0.0005727437674067914
+36,Core Zone VAV Discharge Air Temperature (K),413580,0,0.0,0,413580,290.9800109863281
+37,Differential Pressure Setpoint of the Chilled Water Loop (Pa),413580,0,0.0,0,413580,18000.0
+38,Differential Pressure Setpoint of the Hot Water Loop (Pa),413580,0,0.0,0,413580,18000.0
+39,East Zone Reheating Coil Valve Power Consumption (W),413580,0,0.0,0,413580,0.0
+40,East Zone Reheating Coil Valve Power Control Signal (W),413580,0,0.0,0,413580,0.0
+41,East Zone Room Cooling Setpoint (K),413580,0,0.0,0,413580,303.1499938964844
+42,East Zone Room Heating Setpoint (K),413580,0,0.0,0,413580,285.1499938964844
+43,East Zone Room Temperature (K),413580,0,0.0,0,413580,297.04638671875
+44,"East Zone VAV Damper Control Signal (fraction, 0: damper should be fully closed to 1: damper should be fully open)",413580,0,0.0,0,413580,0.05000000074505806
+45,"East Zone VAV Damper Position (fraction, 0: fully closed to 1: fully open)",413580,0,0.0,0,413580,0.5384865999221802
+46,East Zone VAV Discharge Air Flow Rate (m3/s),413580,0,0.0,0,413580,0.00011474817438283935
+47,East Zone VAV Discharge Air Temperature (K),413580,0,0.0,0,413580,291.0072021484375
+48,Exhaust Air Mass Flow Rate in the Mixing Box (kg/s),413580,0,0.0,0,413580,0.0
+49,Flow Rate of the Condenser Water Loop (kg/s),413580,0,0.0,0,413580,0.0
+50,Flow Rate of the Hot Water Loop in the Bypass (kg/s),413580,0,0.0,0,413580,0.0
+51,Flow Rate of the Hot Water Loop into the Boiler (kg/s),413580,0,0.0,0,413580,0.0
+52,Flow Rate of the Hot Water Loop into the Heating Coil (kg/s),413580,0,0.0,0,413580,0.0
+53,Gas Consumption (Mass Flow Rate) of the Boiler (kg/s),413580,0,0.0,0,413580,0.0
+54,Heating Coil Heat Transfer Rate (W),413580,0,0.0,0,413580,0.0
+55,"Hot Water Loop Boiler Shutoff Valve Control Signal (fraction, 0: valve should be fully closed to 1: valve should be fully open)",413580,0,0.0,0,413580,0.0
+56,"Hot Water Loop Bypass Valve Control Signal (fraction, 0: valve should be fully closed to 1: valve should be fully open)",413580,0,0.0,0,413580,0.0
+57,"Indicator if the System Operates in Occupied Mode (0: unoccupied mode, 1: occupied mode)",413580,0,0.0,0,413580,0.0
+58,Measured AHU Supply Air Duct Static Pressure (Pa),413580,0,0.0,0,413580,0.0
+59,Measured Differential Pressure Setpoint of the Hot Water Loop (Pa),413580,0,0.0,0,413580,0.0
+60,Measured Differential Pressure of the Chilled Water Loop (Pa),413580,0,0.0,0,413580,0.0
+61,North Zone Reheating Coil Valve Power Consumption (W),413580,0,0.0,0,413580,0.0
+62,North Zone Reheating Coil Valve Power Control Signal (W),413580,0,0.0,0,413580,0.0
+63,North Zone Room Cooling Setpoint (K),413580,0,0.0,0,413580,303.1499938964844
+64,North Zone Room Heating Setpoint (K),413580,0,0.0,0,413580,285.1499938964844
+65,North Zone Room Temperature (K),413580,0,0.0,0,413580,297.0706787109375
+66,"North Zone VAV Damper Control Signal (fraction, 0: damper should be fully closed to 1: damper should be fully open)",413580,0,0.0,0,413580,0.05000000074505806
+67,"North Zone VAV Damper Position (fraction, 0: fully closed to 1: fully open)",413580,0,0.0,0,413580,0.5343563556671143
+68,North Zone VAV Discharge Air Flow Rate (m3/s),413580,0,0.0,0,413580,0.00012070162483723834
+69,Outdoor Air Mass Flow Rate (kg/s),413580,0,0.0,0,413580,3.644796109369963e-08
+70,Power Consumption of the Chilled Water Pump (W),413580,0,0.0,0,413580,0.0
+71,Power Consumption of the Chiller (W),413580,0,0.0,0,413580,0.0
+72,Power Consumption of the Cooling Tower Fan (W),413580,0,0.0,0,413580,0.0
+73,Power Consumption of the Cooling Water Pump (W),413580,0,0.0,0,413580,0.0
+74,Power Consumption of the Hot Water Pump (W),413580,0,0.0,0,413580,0.0
+75,Power Consumption of the Supply Air Fan (W),413580,0,0.0,0,413580,0.0
+76,Return Air Mass Flow Rate in the Mixing Box (kg/s),413580,0,0.0,0,413580,0.001032962347380817
+77,Setpoint of Temperature of the Hot Water Leaving the Boiler (K),413580,0,0.0,0,413580,313.1499938964844
+78,Setpoint of Temperature of the Water Leaving the Chilled Water Loop (K),413580,0,0.0,0,413580,278.1499938964844
+79,South Zone Reheating Coil Valve Power Consumption (W),413580,0,0.0,0,413580,0.0
+80,South Zone Reheating Coil Valve Power Control Signal (W),413580,0,0.0,0,413580,0.0
+81,South Zone Room Cooling Setpoint (K),413580,0,0.0,0,413580,303.1499938964844
+82,South Zone Room Heating Setpoint (K),413580,0,0.0,0,413580,285.1499938964844
+83,South Zone Room Temperature (K),413580,0,0.0,0,413580,297.07257080078125
+84,"South Zone VAV Damper Control Signal (fraction, 0: damper should be fully closed to 1: damper should be fully open)",413580,0,0.0,0,413580,0.05000000074505806
+85,"South Zone VAV Damper Position (fraction, 0: fully closed to 1: fully open)",413580,0,0.0,0,413580,0.43523070216178894
+86,South Zone VAV Discharge Air Flow Rate (m3/s),413580,0,0.0,0,413580,0.00012074047845089808
+87,"Speed Control Signal of the Chilled Water Pump (fraction, 0: pump speed should be 0% to 1: pump speed should be 100%)",413580,0,0.0,0,413580,0.0
+88,"Speed Control Signal of the Cooling Water Pump (fraction, 0: pump speed should be 0% to 1: pump speed should be 100%)",413580,0,0.0,0,413580,0.0
+89,"Speed Control Signal of the Hot Water Pump (fraction, 0: pump speed should be 0% to 1: pump speed should be 100%)",413580,0,0.0,0,413580,0.0
+90,Supply Air Mass Flow Rate (kg/s),413580,0,0.0,0,413580,-0.0010243927245028317
+91,Temperature of the Water Entering the Chilled Water Loop (K),413580,0,0.0,0,413580,293.0299987792969
+92,Temperature of the Water Entering the Condenser Water Loop (K),413580,0,0.0,0,413580,293.1499938964844
+93,Temperature of the Water Entering the Hot Water Loop (K),413580,0,0.0,0,413580,299.97015380859375
+94,Temperature of the Water Leaving the Chilled Water Loop (K),413580,0,0.0,0,413580,284.45001220703125
+95,Temperature of the Water Leaving the Condenser Water Loop (K),413580,0,0.0,0,413580,293.1499938964844
+96,Temperature of the Water Leaving the Hot Water Loop (K),413580,0,0.0,0,413580,310.1172332763672
+97,"True Value for AHU Cooling Coil Valve Stuck Position (fraction, 0: fully closed to 1: fully open)",413580,0,0.0,0,413580,0.0
+98,"True Value for AHU Outdoor Air Damper Stuck Position (fraction, 0: fully closed to 1: fully open)",413580,0,0.0,0,413580,0.0
+99,"WSE Bypass Valve Control Signal (0: fully mechanic cooling is activated, 1: fully mechanic cooling is activated)",413580,0,0.0,0,413580,0.0
+100,"WSE On/Off Signal (0: off, 1: on)",413580,0,0.0,0,413580,0.0
+101,West Zone Reheating Coil Valve Power Consumption (W),413580,0,0.0,0,413580,0.0
+102,West Zone Reheating Coil Valve Power Control Signal (W),413580,0,0.0,0,413580,0.0
+103,West Zone Room Cooling Setpoint (K),413580,0,0.0,0,413580,303.1499938964844
+104,West Zone Room Heating Setpoint (K),413580,0,0.0,0,413580,285.1499938964844
+105,West Zone Room Temperature (K),413580,0,0.0,0,413580,297.1411437988281
+106,"West Zone VAV Damper Control Signal (fraction, 0: damper should be fully closed to 1: damper should be fully open)",413580,0,0.0,0,413580,0.05000000074505806
+107,"West Zone VAV Damper Position (fraction, 0: fully closed to 1: fully open)",413580,0,0.0,0,413580,0.5400000214576721
+108,West Zone VAV Discharge Air Flow Rate (m3/s),413580,0,0.0,0,413580,8.91516865522135e-05
+109,West Zone VAV Discharge Air Temperature (K),413580,0,0.0,0,413580,291.0061340332031

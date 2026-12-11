@@ -1,0 +1,13 @@
+domain,support_fraction_requested,support_fraction_actual,support_n,gap_n,query_n,support_normal_n,support_fault_n,query_normal_n,query_fault_n,support_file_n,gap_file_n,query_file_n,external_file_n,shared_frozen_group_n_expected,raw_overlap_file_n,chronology_violation_file_n,missing_embargo_file_n,support_episode_without_query_n,historical_count_reference_match,status,reason
+07_G36-Cyber,0.05,0.0425531914893617,16,8,352,4,12,88,264,8,8,8,8,8,0,0,0,0,,PASS,ok
+07_G36-Cyber,0.1,0.10638297872340426,40,8,328,10,30,82,246,8,8,8,8,8,0,0,0,0,True,PASS,ok
+07_G36-Cyber,0.2,0.19148936170212766,72,8,296,18,54,74,222,8,8,8,8,8,0,0,0,0,True,PASS,ok
+07_G36-Cyber,0.3,0.2978723404255319,112,8,256,28,84,64,192,8,8,8,8,8,0,0,0,0,True,PASS,ok
+07_G36-Cyber,0.4,0.40425531914893614,152,8,216,38,114,54,162,8,8,8,8,8,0,0,0,0,True,PASS,ok
+07_G36-Cyber,0.5,0.5106382978723404,192,8,176,48,144,44,132,8,8,8,8,8,0,0,0,0,True,PASS,ok
+08_G36-HIL,0.05,0.04291845493562232,10,5,218,2,8,44,174,5,5,5,5,5,0,0,0,0,,PASS,ok
+08_G36-HIL,0.1,0.10300429184549356,24,5,204,5,19,41,163,5,5,5,5,5,0,0,0,0,True,PASS,ok
+08_G36-HIL,0.2,0.19313304721030042,45,5,183,9,36,37,146,5,5,5,5,5,0,0,0,0,True,PASS,ok
+08_G36-HIL,0.3,0.30042918454935624,70,5,158,14,56,32,126,5,5,5,5,5,0,0,0,0,True,PASS,ok
+08_G36-HIL,0.4,0.4034334763948498,94,5,134,19,75,27,107,5,5,5,5,5,0,0,0,0,True,PASS,ok
+08_G36-HIL,0.5,0.5064377682403434,118,5,110,24,94,22,88,5,5,5,5,5,0,0,0,0,True,PASS,ok

@@ -1,0 +1,177 @@
+{
+  "scaler_fit": "internal_train_only",
+  "domains": {
+    "07_G36-Cyber": {
+      "feature_n": 110,
+      "features_extreme_gt6_ge_5pct_n": 1,
+      "features_abs_smd_ge_2_n": 0,
+      "top5_extreme_z_features": [
+        {
+          "feature": "Measured AHU Supply Air Duct Static Pressure (Pa)",
+          "engineering_group": "pressure",
+          "target_extreme_abs_z_gt6_rate": 0.0700354609929078
+        },
+        {
+          "feature": "Flow Rate of the Hot Water Loop in the Bypass (kg/s)",
+          "engineering_group": "flow",
+          "target_extreme_abs_z_gt6_rate": 0.047429078014184396
+        },
+        {
+          "feature": "AHU Mixed Air Temperature (K)",
+          "engineering_group": "temperature",
+          "target_extreme_abs_z_gt6_rate": 0.0
+        },
+        {
+          "feature": "AHU Outdoor Air Dry Bulb Temperature (K)",
+          "engineering_group": "temperature",
+          "target_extreme_abs_z_gt6_rate": 0.0
+        },
+        {
+          "feature": "AHU Outdoor Air Wet Bulb Temperature (K)",
+          "engineering_group": "temperature",
+          "target_extreme_abs_z_gt6_rate": 0.0
+        }
+      ],
+      "top5_abs_smd_features": [
+        {
+          "feature": "Temperature of the Water Entering the Hot Water Loop (K)",
+          "engineering_group": "temperature",
+          "abs_smd": 1.0204381942749023
+        },
+        {
+          "feature": "Temperature of the Water Leaving the Hot Water Loop (K)",
+          "engineering_group": "temperature",
+          "abs_smd": 0.975691556930542
+        },
+        {
+          "feature": "AHU Mixed Air Temperature (K)",
+          "engineering_group": "temperature",
+          "abs_smd": 0.9011514186859132
+        },
+        {
+          "feature": "Temperature of the Water Entering the Condenser Water Loop (K)",
+          "engineering_group": "temperature",
+          "abs_smd": 0.8190870881080627
+        },
+        {
+          "feature": "AHU Outdoor Air Dry Bulb Temperature (K)",
+          "engineering_group": "temperature",
+          "abs_smd": 0.8152281641960144
+        }
+      ],
+      "top5_wasserstein_features": [
+        {
+          "feature": "Measured AHU Supply Air Duct Static Pressure (Pa)",
+          "engineering_group": "pressure",
+          "wasserstein": 1.0794892444828583
+        },
+        {
+          "feature": "Temperature of the Water Entering the Condenser Water Loop (K)",
+          "engineering_group": "temperature",
+          "wasserstein": 0.8636282871722686
+        },
+        {
+          "feature": "Temperature of the Water Leaving the Condenser Water Loop (K)",
+          "engineering_group": "temperature",
+          "wasserstein": 0.8426685941256927
+        },
+        {
+          "feature": "Control Signal for AHU Return Air Damper (fraction, 0: damper should be fully closed to 1: damper should be fully open)",
+          "engineering_group": "damper",
+          "wasserstein": 0.8397543789130841
+        },
+        {
+          "feature": "Power Consumption of the Chilled Water Pump (W)",
+          "engineering_group": "power_energy",
+          "wasserstein": 0.8232632668523302
+        }
+      ]
+    },
+    "08_G36-HIL": {
+      "feature_n": 110,
+      "features_extreme_gt6_ge_5pct_n": 1,
+      "features_abs_smd_ge_2_n": 2,
+      "top5_extreme_z_features": [
+        {
+          "feature": "AHU Supply Air Duct Static Pressure Setpoint (Pa)",
+          "engineering_group": "pressure",
+          "target_extreme_abs_z_gt6_rate": 0.31402002861230327
+        },
+        {
+          "feature": "Power Consumption of the Cooling Water Pump (W)",
+          "engineering_group": "power_energy",
+          "target_extreme_abs_z_gt6_rate": 0.012160228898426323
+        },
+        {
+          "feature": "Power Consumption of the Chiller (W)",
+          "engineering_group": "power_energy",
+          "target_extreme_abs_z_gt6_rate": 0.00357653791130186
+        },
+        {
+          "feature": "AHU Mixed Air Temperature (K)",
+          "engineering_group": "temperature",
+          "target_extreme_abs_z_gt6_rate": 0.0
+        },
+        {
+          "feature": "AHU Outdoor Air Dry Bulb Temperature (K)",
+          "engineering_group": "temperature",
+          "target_extreme_abs_z_gt6_rate": 0.0
+        }
+      ],
+      "top5_abs_smd_features": [
+        {
+          "feature": "Control Signal for AHU Exhaust Air Damper (fraction, 0: damper should be fully closed to 1: damper should be fully open)",
+          "engineering_group": "damper",
+          "abs_smd": 4.390244007110596
+        },
+        {
+          "feature": "Setpoint of Temperature of the Water Leaving the Chilled Water Loop (K)",
+          "engineering_group": "temperature",
+          "abs_smd": 3.281091928482056
+        },
+        {
+          "feature": "AHU Mixed Air Temperature (K)",
+          "engineering_group": "temperature",
+          "abs_smd": 1.7027095556259155
+        },
+        {
+          "feature": "Cooling Coil Discharge Air Temperature (K)",
+          "engineering_group": "temperature",
+          "abs_smd": 1.463121771812439
+        },
+        {
+          "feature": "True Value for AHU Outdoor Air Damper Stuck Position (fraction, 0: fully closed to 1: fully open)",
+          "engineering_group": "damper",
+          "abs_smd": 1.4080153703689575
+        }
+      ],
+      "top5_wasserstein_features": [
+        {
+          "feature": "AHU Supply Air Duct Static Pressure Setpoint (Pa)",
+          "engineering_group": "pressure",
+          "wasserstein": 10.73792864980886
+        },
+        {
+          "feature": "Control Signal for AHU Exhaust Air Damper (fraction, 0: damper should be fully closed to 1: damper should be fully open)",
+          "engineering_group": "damper",
+          "wasserstein": 3.295442056982819
+        },
+        {
+          "feature": "Setpoint of Temperature of the Water Leaving the Chilled Water Loop (K)",
+          "engineering_group": "temperature",
+          "wasserstein": 2.4162039229058068
+        },
+        {
+          "feature": "Differential Pressure Setpoint of the Chilled Water Loop (Pa)",
+          "engineering_group": "pressure",
+          "wasserstein": 1.676273340932573
+        },
+        {
+          "feature": "Cooling Coil Discharge Air Temperature (K)",
+          "engineering_group": "temperature",
+          "wasserstein": 1.6180415194313529
+        }
+      ]
+    }
+  }
+}

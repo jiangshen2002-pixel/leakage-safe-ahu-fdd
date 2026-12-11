@@ -1,0 +1,3 @@
+domain,n,fault_prevalence,source_test_fault_prevalence,label_shift_abs,domain_classifier_auc_mean,domain_classifier_auc_sd,domain_classifier_valid_folds,domain_classifier_n_splits_requested,domain_classifier_status,source_group_n,target_group_n,nonfinite_rate,extreme_abs_z_gt6_rate,near_flat_window_feature_rate
+07_G36-Cyber,376,0.75,0.6532799771330571,0.09672002286694292,0.9684568721470612,0.035550906968480026,5,5,ok,721,8,0.0,0.00106785944551902,0.6897243713733076
+08_G36-HIL,233,0.7982832618025751,0.6532799771330571,0.14500328466951806,0.999996958313689,6.801417357354709e-06,5,5,ok,721,5,0.0,0.002997789049291195,0.6500195083886071

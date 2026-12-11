@@ -1,0 +1,61 @@
+{
+  "project_root": "/cloud/JiangShen/ENB_revision_20260805",
+  "data_dir": "04_data_processed_frozen/enb110d_revision_clean_v1_1",
+  "output_dir": "08_results_revision/ENB110D_revision_experiments_v1_3_clean_v1_1",
+  "expected_x_sha256": "de5ed532d43914bb3c0bfca0676148cebb263b86097f8b9edcf533a7c0ab6009",
+  "expected_y_sha256": "ef609a65b53a6bab87e08c6f3ef8a80e7d1efc10a60022474726ce20cc62a6a7",
+  "expected_shape": [
+    58484,
+    12,
+    110
+  ],
+  "internal_domains": [
+    "03_RBC-5wk",
+    "04_G36-1wk",
+    "05_G36-5wk",
+    "06_G36-Degrad"
+  ],
+  "external_domains": [
+    "07_G36-Cyber",
+    "08_G36-HIL"
+  ],
+  "seeds": [
+    42,
+    1234,
+    2024,
+    2025,
+    3407
+  ],
+  "primary_support_fraction": 0.2,
+  "support_fractions": [
+    0.05,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5
+  ],
+  "review_budgets": [
+    0.0,
+    0.1,
+    0.2,
+    0.3
+  ],
+  "temporal_median_window": 3,
+  "batch_size": 256,
+  "epochs_smoke": 3,
+  "epochs_full": 50,
+  "learning_rate": 0.001,
+  "hidden_dim": 128,
+  "dropout": 0.2,
+  "uda_weight": 0.1,
+  "pseudo_confidence": 0.8,
+  "bootstrap_reps": 1000,
+  "graph_top_k": 8,
+  "partition_protocol": "within_file_chronological_window_embargo_v1_2",
+  "external_gap_windows": 1,
+  "window_len": 12,
+  "stride": 6,
+  "primary_review_stage": "plus_temporal_median",
+  "calibration_policy": "audit_only_no_target_query_calibration"
+}

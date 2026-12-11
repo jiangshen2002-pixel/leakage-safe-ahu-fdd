@@ -1,0 +1,10 @@
+{
+  "protocol": "within_file_chronological_window_embargo_v1_2",
+  "label_blind_partition": true,
+  "why_not_group_disjoint_inside_external_test": "In the recovered Cyber/HIL metadata, each independent external file is one frozen group. Requiring a second group-disjoint split would assign whole single-condition files to one role and collapse class support. Frozen group-disjointness is retained between internal development and external_test; commissioning support/query are instead separated within each already-held-out external episode by raw-row-safe temporal embargo.",
+  "rule": "Within each independent relative_path: round(n_windows * support_fraction) earliest windows -> support; at least one following window -> embargo; remaining later windows -> query. Embargo expands automatically if needed until support/query raw rows are disjoint.",
+  "window_len": 12,
+  "stride": 6,
+  "minimum_embargo_windows": 1,
+  "pass_requirement": "For every nonzero support fraction, aggregated support and query contain both classes; every support-bearing episode has an embargo and later query; support/query raw rows do not overlap; chronological ordering is preserved."
+}

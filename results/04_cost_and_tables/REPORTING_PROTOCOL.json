@@ -1,0 +1,9 @@
+{
+  "primary_claim_rule": "No query labels are used for preprocessing, model selection, support selection, calibration fitting, or review-budget selection.",
+  "external_support_rule": "Cyber/HIL are first held out as frozen external domains. Within each independent external file/run, earliest windows are support, at least one subsequent window is embargoed (expanded if needed to eliminate raw-row overlap), and later windows are query. Partitioning is label-blind; support labels are revealed only for the declared limited-target adapter.",
+  "uda_rule": "CORAL/MMD/DANN/CCAlign use target support features without target labels.",
+  "review_rule": "Review budgets are pre-specified (0/10/20/30%); lowest-confidence windows from the adapter and smoothed probabilities are routed to review. No best-on-query review point is selected.",
+  "ensemble_rule": "Mean probability across the five pre-declared random-seed GRU models.",
+  "calibration_rule": "Calibration is audited with Brier score, ECE and reliability-bin tables. V1.3 does not fit a target-query calibration transform; the unstable support-only Platt stage from V1.2 is excluded from the primary pipeline.",
+  "digital_twin_note": "These experiments validate a deployment-oriented FDD decision layer; they do not by themselves establish a continuously synchronized digital twin."
+}

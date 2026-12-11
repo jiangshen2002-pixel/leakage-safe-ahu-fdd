@@ -1,0 +1,52 @@
+{
+  "status": "PASS",
+  "X_shape": [
+    58484,
+    12,
+    110
+  ],
+  "X_dtype": "float32",
+  "y_shape": [
+    58484
+  ],
+  "y_dtype": "int64",
+  "split_counts": {
+    "train": 34465,
+    "gap": 9704,
+    "test": 6997,
+    "val": 6709,
+    "external_test": 609
+  },
+  "cross_split_group_count": 0,
+  "internal_train_n": 34465,
+  "internal_val_n": 6709,
+  "internal_test_n": 6997,
+  "external_counts": {
+    "07_G36-Cyber": 376,
+    "08_G36-HIL": 233
+  },
+  "scaler_fit_rule": "internal domains AND strict_split=train only",
+  "support_selection_rule": "within each already-held-out external file/run, deterministic earliest windows are support; at least one intervening window is embargoed and enlarged if required for raw-row disjointness; no target labels are used for partitioning",
+  "primary_support_fraction": 0.2,
+  "support_fractions": [
+    0.05,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5
+  ],
+  "review_budgets": [
+    0.0,
+    0.1,
+    0.2,
+    0.3
+  ],
+  "seeds": [
+    42,
+    1234,
+    2024,
+    2025,
+    3407
+  ]
+}

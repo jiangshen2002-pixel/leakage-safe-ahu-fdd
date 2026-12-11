@@ -1,0 +1,6 @@
+# Versions were not pinned in the frozen run (Python 3.12).
+numpy
+pandas
+scipy
+scikit-learn
+torch

@@ -1,0 +1,173 @@
+{
+  "status": "PASS",
+  "failures": [],
+  "warnings": [],
+  "clean_data": {
+    "X_shape": [
+      58484,
+      12,
+      110
+    ],
+    "X_dtype": "float32",
+    "y_shape": [
+      58484
+    ],
+    "y_dtype": "int64",
+    "remaining_nonfinite_n": 0,
+    "remaining_minus123456_n": 0,
+    "split_counts": {
+      "train": 34465,
+      "gap": 9704,
+      "test": 6997,
+      "val": 6709,
+      "external_test": 609
+    },
+    "cross_split_group_n": 0
+  },
+  "csv_audit": {
+    "csv_file_n": 210,
+    "csv_read_failure_n": 0
+  },
+  "seed_coverage": {
+    "mlp": {
+      "seeds_found": [
+        42,
+        1234,
+        2024,
+        2025,
+        3407
+      ],
+      "expected": [
+        42,
+        1234,
+        2024,
+        2025,
+        3407
+      ],
+      "complete": true
+    },
+    "cnn1d": {
+      "seeds_found": [
+        42,
+        1234,
+        2024,
+        2025,
+        3407
+      ],
+      "expected": [
+        42,
+        1234,
+        2024,
+        2025,
+        3407
+      ],
+      "complete": true
+    },
+    "gru": {
+      "seeds_found": [
+        42,
+        1234,
+        2024,
+        2025,
+        3407
+      ],
+      "expected": [
+        42,
+        1234,
+        2024,
+        2025,
+        3407
+      ],
+      "complete": true
+    },
+    "coral": {
+      "seeds_found": [
+        42,
+        1234,
+        2024,
+        2025,
+        3407
+      ],
+      "expected": [
+        42,
+        1234,
+        2024,
+        2025,
+        3407
+      ],
+      "complete": true
+    },
+    "mmd": {
+      "seeds_found": [
+        42,
+        1234,
+        2024,
+        2025,
+        3407
+      ],
+      "expected": [
+        42,
+        1234,
+        2024,
+        2025,
+        3407
+      ],
+      "complete": true
+    },
+    "dann": {
+      "seeds_found": [
+        42,
+        1234,
+        2024,
+        2025,
+        3407
+      ],
+      "expected": [
+        42,
+        1234,
+        2024,
+        2025,
+        3407
+      ],
+      "complete": true
+    },
+    "ccalign": {
+      "seeds_found": [
+        42,
+        1234,
+        2024,
+        2025,
+        3407
+      ],
+      "expected": [
+        42,
+        1234,
+        2024,
+        2025,
+        3407
+      ],
+      "complete": true
+    },
+    "corrgcn_coral": {
+      "seeds_found": [
+        42,
+        1234,
+        2024,
+        2025,
+        3407
+      ],
+      "expected": [
+        42,
+        1234,
+        2024,
+        2025,
+        3407
+      ],
+      "complete": true
+    },
+    "lr": {
+      "note": "LR is treated as a deterministic baseline; five stochastic repeats are not required."
+    }
+  },
+  "completion_log_found_n": 1
+}

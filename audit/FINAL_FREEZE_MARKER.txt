@@ -1,0 +1,39 @@
+ENB110D FINAL REVISION RESULT FREEZE
+====================================
+
+Date:
+2026-08-07T15:04:47+00:00
+
+Clean X SHA256:
+de5ed532d43914bb3c0bfca0676148cebb263b86097f8b9edcf533a7c0ab6009
+
+Historical / frozen experimental design:
+X shape: 58484 x 12 x 110
+Seeds: 42, 1234, 2024, 2025, 3407
+Primary external support fraction: 0.20
+Support sensitivity: 0.05, 0.10, 0.20, 0.30, 0.40, 0.50
+Review budgets: 0.00, 0.10, 0.20, 0.30
+
+Internal split:
+train = 34465
+val = 6709
+test = 6997
+gap = 9704
+
+External:
+Cyber = 376
+HIL = 233
+
+Completion:
+PRE-FLIGHT PASS
+EXTERNAL PARTITION AUDIT PASS
+DOMAIN SHIFT AUDIT PASS
+DOMAIN SHIFT FEATURE DECOMPOSITION PASS
+CORE MODEL RUN COMPLETE
+SUPPORT / ABLATION RUN COMPLETE
+COST/TABLE STAGE COMPLETE
+ENB110D V1.3 FULL COMPLETE
+
+Status:
+RESULTS FROZEN.
+NO POST-HOC MODEL/HYPERPARAMETER RETUNING AUTHORIZED.

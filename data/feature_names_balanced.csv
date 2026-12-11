@@ -1,0 +1,111 @@
+feature
+AHU Mixed Air Temperature (K)
+AHU Outdoor Air Dry Bulb Temperature (K)
+AHU Outdoor Air Wet Bulb Temperature (K)
+AHU Return Air Temperature (K)
+AHU Supply Air Duct Static Pressure Setpoint (Pa)
+"AHU Supply Air Fan Status (0: off, 1: on)"
+AHU Supply Air Temperature (K)
+AHU Supply Air Temperature Setpoint (K)
+"Boiler Control Signal (0: off, 1: on)"
+"Boiler Plant Equipment Operation Signal (0: off, 1: on)"
+Chilled Water Flow Rate of the Chilled Water Loop into the Cooling Coil (kg/s)
+Chilled Water Flow Rate of the Chiller (kg/s)
+Chilled Water Flow Rate of the WSE (kg/s)
+"Chiller Bypass Valve Control Signal (0: free cooling mode is deactivated, 1: free cooling is activated)"
+"Chiller On/Off Signal (0: off, 1: on)"
+"Chiller Plant Equipment Operation Signal (0: off, 1: on)"
+"Condenser Water Loop Shutoff Valve Control Signal (fraction, 0: valve should be fully closed to 1: valve should be fully open)"
+"Control Signal for AHU Cooling Coil Valve from BAS (fraction, 0: valve should be fully closed to 1: valve should be fully open)"
+"Control Signal for AHU Exhaust Air Damper (fraction, 0: damper should be fully closed to 1: damper should be fully open)"
+"Control Signal for AHU Heating Coil Valve (fraction, 0: valve should be fully closed to 1: valve should be fully open)"
+"Control Signal for AHU Outdoor Air Damper from BAS (fraction, 0: damper should be fully closed to 1: damper should be fully open)"
+"Control Signal for AHU Return Air Damper (fraction, 0: damper should be fully closed to 1: damper should be fully open)"
+Cooling Coil Discharge Air Temperature (K)
+Cooling Coil Heat Transfer Rate (W)
+"Cooling Mode Control Signal (1: free cooling , 2: partial mechanical, 3: full mechanical, 4: off)"
+"Cooling Tower Fan Speed Control Signal (fraction, 0: fan speed should be 0% to 1:fan speed should be 100%)"
+Cooling Water Flow Rate of the Chiller (kg/s)
+Cooling Water Flow Rate of the WSE (kg/s)
+Core Zone Reheating Coil Valve Power Consumption (W)
+Core Zone Reheating Coil Valve Power Control Signal (W)
+Core Zone Room Cooling Setpoint (K)
+Core Zone Room Heating Setpoint (K)
+Core Zone Room Temperature (K)
+"Core Zone VAV Damper Control Signal (fraction, 0: damper should be fully closed to 1: damper should be fully open)"
+"Core Zone VAV Damper Position (fraction, 0: fully closed to 1: fully open)"
+Core Zone VAV Discharge Air Flow Rate (m3/s)
+Core Zone VAV Discharge Air Temperature (K)
+Differential Pressure Setpoint of the Chilled Water Loop (Pa)
+Differential Pressure Setpoint of the Hot Water Loop (Pa)
+East Zone Reheating Coil Valve Power Consumption (W)
+East Zone Reheating Coil Valve Power Control Signal (W)
+East Zone Room Cooling Setpoint (K)
+East Zone Room Heating Setpoint (K)
+East Zone Room Temperature (K)
+"East Zone VAV Damper Control Signal (fraction, 0: damper should be fully closed to 1: damper should be fully open)"
+"East Zone VAV Damper Position (fraction, 0: fully closed to 1: fully open)"
+East Zone VAV Discharge Air Flow Rate (m3/s)
+East Zone VAV Discharge Air Temperature (K)
+Exhaust Air Mass Flow Rate in the Mixing Box (kg/s)
+Flow Rate of the Condenser Water Loop (kg/s)
+Flow Rate of the Hot Water Loop in the Bypass (kg/s)
+Flow Rate of the Hot Water Loop into the Boiler (kg/s)
+Flow Rate of the Hot Water Loop into the Heating Coil (kg/s)
+Gas Consumption (Mass Flow Rate) of the Boiler (kg/s)
+Heating Coil Heat Transfer Rate (W)
+"Hot Water Loop Boiler Shutoff Valve Control Signal (fraction, 0: valve should be fully closed to 1: valve should be fully open)"
+"Hot Water Loop Bypass Valve Control Signal (fraction, 0: valve should be fully closed to 1: valve should be fully open)"
+"Indicator if the System Operates in Occupied Mode (0: unoccupied mode, 1: occupied mode)"
+Measured AHU Supply Air Duct Static Pressure (Pa)
+Measured Differential Pressure Setpoint of the Hot Water Loop (Pa)
+Measured Differential Pressure of the Chilled Water Loop (Pa)
+North Zone Reheating Coil Valve Power Consumption (W)
+North Zone Reheating Coil Valve Power Control Signal (W)
+North Zone Room Cooling Setpoint (K)
+North Zone Room Heating Setpoint (K)
+North Zone Room Temperature (K)
+"North Zone VAV Damper Control Signal (fraction, 0: damper should be fully closed to 1: damper should be fully open)"
+"North Zone VAV Damper Position (fraction, 0: fully closed to 1: fully open)"
+North Zone VAV Discharge Air Flow Rate (m3/s)
+Outdoor Air Mass Flow Rate (kg/s)
+Power Consumption of the Chilled Water Pump (W)
+Power Consumption of the Chiller (W)
+Power Consumption of the Cooling Tower Fan (W)
+Power Consumption of the Cooling Water Pump (W)
+Power Consumption of the Hot Water Pump (W)
+Power Consumption of the Supply Air Fan (W)
+Return Air Mass Flow Rate in the Mixing Box (kg/s)
+Setpoint of Temperature of the Hot Water Leaving the Boiler (K)
+Setpoint of Temperature of the Water Leaving the Chilled Water Loop (K)
+South Zone Reheating Coil Valve Power Consumption (W)
+South Zone Reheating Coil Valve Power Control Signal (W)
+South Zone Room Cooling Setpoint (K)
+South Zone Room Heating Setpoint (K)
+South Zone Room Temperature (K)
+"South Zone VAV Damper Control Signal (fraction, 0: damper should be fully closed to 1: damper should be fully open)"
+"South Zone VAV Damper Position (fraction, 0: fully closed to 1: fully open)"
+South Zone VAV Discharge Air Flow Rate (m3/s)
+"Speed Control Signal of the Chilled Water Pump (fraction, 0: pump speed should be 0% to 1: pump speed should be 100%)"
+"Speed Control Signal of the Cooling Water Pump (fraction, 0: pump speed should be 0% to 1: pump speed should be 100%)"
+"Speed Control Signal of the Hot Water Pump (fraction, 0: pump speed should be 0% to 1: pump speed should be 100%)"
+Supply Air Mass Flow Rate (kg/s)
+Temperature of the Water Entering the Chilled Water Loop (K)
+Temperature of the Water Entering the Condenser Water Loop (K)
+Temperature of the Water Entering the Hot Water Loop (K)
+Temperature of the Water Leaving the Chilled Water Loop (K)
+Temperature of the Water Leaving the Condenser Water Loop (K)
+Temperature of the Water Leaving the Hot Water Loop (K)
+"True Value for AHU Cooling Coil Valve Stuck Position (fraction, 0: fully closed to 1: fully open)"
+"True Value for AHU Outdoor Air Damper Stuck Position (fraction, 0: fully closed to 1: fully open)"
+"WSE Bypass Valve Control Signal (0: fully mechanic cooling is activated, 1: fully mechanic cooling is activated)"
+"WSE On/Off Signal (0: off, 1: on)"
+West Zone Reheating Coil Valve Power Consumption (W)
+West Zone Reheating Coil Valve Power Control Signal (W)
+West Zone Room Cooling Setpoint (K)
+West Zone Room Heating Setpoint (K)
+West Zone Room Temperature (K)
+"West Zone VAV Damper Control Signal (fraction, 0: damper should be fully closed to 1: damper should be fully open)"
+"West Zone VAV Damper Position (fraction, 0: fully closed to 1: fully open)"
+West Zone VAV Discharge Air Flow Rate (m3/s)
+West Zone VAV Discharge Air Temperature (K)
